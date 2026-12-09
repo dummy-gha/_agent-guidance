@@ -24,6 +24,9 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
         - 'actions/setup-node@v7.1.0'
+    '.github/workflows/kit-update.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'actions/create-github-app-token@v3.4.0'
     '.github/workflows/privacy-comment-alert.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
