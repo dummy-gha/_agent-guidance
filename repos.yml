@@ -261,10 +261,7 @@ cron_coverage:
     - acsi-agentskills
     - acsi-agentskills-private
     - repo-settings
-    # skills-evals is not listed while you have no such repo: a name neither
-    # owner has fails dependabot-config-health.yml every day. The adoption
-    # kit's bootstrap/regenerate.sh evals-fleet puts it here, in place of
-    # this comment, with the evals track.
+    - skills-evals
     - wsl-automation
 
   # Deliberately NOT audited, and not expected to be checked out. Recorded so
